@@ -10,6 +10,8 @@
 |------|------|----------|----------|----------|------------|--------|------|
 | 2026-06-08 | 阶段一 | 初始化项目结构，创建 README/AGENTS/实验日志/论文笔记 | `mkdir -p ... && 创建多个文档文件` | 成功：目录结构 19 个目录，4 个文档文件创建完成 | N/A | AI助手 | 仅创建文档，未执行任何部署命令 |
 | 2026-06-08 | 阶段一 | 生成阶段一 SockShop 部署指南 | `Write docs/stage1_deployment.md` | 成功：创建 10 节完整部署指南，含前置检查/部署/验证/排错/截图清单 | N/A | AI助手 | 文档待实际部署时验证。此记录不表示已执行任何部署操作。 |
+| 2026-06-08 | 阶段一/二/三/四 | C 负责人完善 GDN 论文阅读笔记、创建数据映射文档、截图清单、成员贡献说明、报告大纲、PPT 大纲 | `Edit docs/paper_notes.md` + `Write docs/gdn_prometheus_mapping.md` + `Write docs/report_assets_checklist.md` + `Write docs/member_contribution.md` + `Write report/report_outline.md` + `Write report/ppt_outline.md` | 成功：完成 6 份文档的创建/更新，新增约 15000 字的详细内容。paper_notes.md 新增方法总览、实验设置、评估指标、差异对比、阶段四说明等 6 个章节。 | N/A | C | 仅文档工作，未执行任何部署/测试命令。所有实验结果标记为"待补充"。无编造数据。 |
+| 2026-06-08 | 全面复查 | 修正 4 个 Markdown 文件中可能被误解为"实验已完成"的表述 | `Edit` × 13 处修改（ppt_outline 9处 + report_outline 2处 + paper_notes 1处 + gdn_prometheus_mapping 1处） | 成功：ppt_outline 第15页拆分为 C 文档工作(✅)和 A/B 实验工作(⏳)；paper_notes 脚本项改为"设计完成/代码待编写"；gdn_prometheus 数据流图标注为"目标架构"；讲解要点从过去完成时改为待补充 | N/A | C | 无新增内容，仅做措辞修正。文档结构未变。未编造任何实验数据。 |
 
 ---
 
